@@ -1,0 +1,3 @@
+compile=True
+sigma15=2.5999999999999996
+image=real
