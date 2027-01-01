@@ -1,0 +1,16 @@
+GPU: Tesla T4
+CUDA (PyTorch build): 13.0
+PyTorch: 2.14.1+cu130
+cuDNN benchmark flag: False
+OpenCV: 4.14.0
+NumPy: 2.4.6
+SciPy: 1.16.3
+Python: 3.13.18
+CPU: Intel(R) Xeon(R) CPU @ 2.00GHz
+CPU logical cores: 2
+OpenCV threads: 2
+Image used for main benchmark: real (skimage.data.camera (512x512 photo))
+REPEATS: 6
+RUNS per measurement: 30
+WARMUP: 5
+SMOKE: False

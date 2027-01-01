@@ -1,0 +1,9 @@
+filter,size,wall_T_GPU_ms,gpu_busy_ms_per_call,device_ops_per_call
+Gaussian-2D,320x240,0.045192,0.0171,2.0
+Gaussian-Separable,320x240,0.064427,0.02242,4.0
+Sobel,320x240,0.169356,0.041932,14.0
+FFT,320x240,0.449396,0.140441,45.0
+Gaussian-2D,1280x960,0.122473,0.182548,2.0
+Gaussian-Separable,1280x960,0.194082,0.338349,4.0
+Sobel,1280x960,0.420855,0.77303,14.0
+FFT,1280x960,1.347011,2.594366,45.0
